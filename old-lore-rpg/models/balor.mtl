@@ -1,0 +1,36 @@
+newmtl mat_0
+Kd 0.588 0.157 0.118
+
+newmtl mat_1
+Kd 0.941 0.902 0.784
+
+newmtl mat_2
+Kd 0.431 0.098 0.078
+
+newmtl mat_3
+Kd 1.000 0.941 0.784
+
+newmtl mat_4
+Kd 1.000 0.314 0.078
+
+newmtl mat_5
+Kd 0.353 0.353 0.373
+
+newmtl mat_6
+Kd 1.000 0.627 0.118
+
+newmtl mat_7
+Kd 1.000 0.667 0.118
+
+newmtl mat_8
+Kd 1.000 0.706 0.118
+
+newmtl mat_9
+Kd 1.000 0.745 0.118
+
+newmtl mat_10
+Kd 1.000 0.784 0.118
+
+newmtl mat_11
+Kd 1.000 0.824 0.118
+
